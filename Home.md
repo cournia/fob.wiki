@@ -101,7 +101,7 @@ while( 1 ) {
 
 API documentation can be found by running the *make docs* rule, which will generate documents in the *api/* directory.
 
-Here you can find an example of a hardware configuration that is know to work with **libfob**.
+[Here](../Clemson-University-Flock-of-Birds-Setup) you can find an example of a hardware configuration that is know to work with **libfob**.
 
 ##Supported Hardware
 
