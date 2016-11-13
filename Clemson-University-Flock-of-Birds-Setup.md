@@ -1,5 +1,3 @@
-## Introduction
-
 Here's an example of the setup used to develop **libfob**. I have two birds in my flock, a Head Mounted Display (HMD) and a 6DOF mouse.
 
 ![](https://github.com/cournia/fob/blob/master/docs/images/fob5.png)
