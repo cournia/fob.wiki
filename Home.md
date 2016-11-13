@@ -2,6 +2,8 @@
 
 **libfob** is a C++ interface to [Ascension Technology Corporation's](http://www.ascension-tech.com/) Flock of Birds position and orientation measurement system.
 
+Code can be found at [https://github.com/cournia/fob/](https://github.com/cournia/fob).
+
 ## Overview
 
 **libfob** provides an interface to the Flock of Birds hardware. Tedious and error prone tasks such as configuring the flock's data mode, sending commands to the flock, and decoding the data received from the flock are all hidden behind **libfob**'s interface.
