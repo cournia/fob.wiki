@@ -4,6 +4,8 @@
 
 Code can be found at [https://github.com/cournia/fob/](https://github.com/cournia/fob).
 
+Releases can be found at [https://github.com/cournia/fob/releases](https://github.com/cournia/fob/releases).
+
 ## Overview
 
 **libfob** provides an interface to the Flock of Birds hardware. Tedious and error prone tasks such as configuring the flock's data mode, sending commands to the flock, and decoding the data received from the flock are all hidden behind **libfob**'s interface.
