@@ -42,7 +42,7 @@ However, **libfob** returns orientation information in relation to the reference
 
 ![](https://github.com/cournia/fob/blob/master/docs/images/fob-gl.jpg)
 
-##Example
+## Example
 
 Below is a small example on how to use **libfob**. For more in-depth information on how to use the library, consult the API documentation.
 
@@ -101,19 +101,19 @@ while( 1 ) {
 }
 ```
 
-##Documentation
+## Documentation
 
 API documentation can be found by running the *make docs* rule, which will generate documents in the *api/* directory.
 
 [Here](../Clemson-University-Flock-of-Birds-Setup) you can find an example of a hardware configuration that is know to work with **libfob**.
 
-##Supported Hardware
+## Supported Hardware
 
 **libfob** is capable of running with one/multiple transmitters/receivers. The library has been tested using the flock's RS232 serial interface. The RS422/485 interfaces are untested. The flock is assumed to be in "normal" addressing mode (as opposed to "expanded" or "super-expanded").
 
 If pin 7 of the RS232 capable is attached, then libfob is capable of performing a hardware reset of the flock. This is very important since it is fairly easy to put older version of flock hardware into an error state.
 
-##Supported Platforms
+## Supported Platforms
 
 **libfob** is known to work on the following platforms:
 
@@ -124,10 +124,10 @@ If pin 7 of the RS232 capable is attached, then libfob is capable of performing 
 
 Internally **libfob** uses POSIX pthreads and UNIX's termios serial interface. Alternatives to the above libraries will have to be found when porting libfob to any non-UNIX platform.
 
-##TODO
+## TODO
 
 * Port to WIN32 (native, Cygwin already works)
 
-##Support
+## Support
 
 Please send all comments, complaints, code submission, support requests, etc to Nathan Cournia <nathan@cournia.com>.
